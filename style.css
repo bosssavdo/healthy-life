@@ -1,0 +1,54 @@
+:root {
+    --primary: #10b981;
+    --primary-dark: #059669;
+    --secondary: #3b82f6;
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --text-muted: #64748b;
+    --border: #e2e8f0;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); line-height: 1.6; }
+.container { max-width: 1000px; margin: 0 auto; padding: 0 1.5rem; }
+
+.nav { background: #fff; padding: 1.2rem 0; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+.nav-flex { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); display: flex; align-items: center; gap: 0.5rem; text-decoration: none; }
+
+.hero { padding: 5rem 0; text-align: center; background: linear-gradient(135deg, #10b98110, #3b82f610); border-radius: 0 0 60px 60px; }
+.hero h1 { font-size: 2.5rem; margin-bottom: 1rem; color: #0f172a; }
+.hero p { font-size: 1.1rem; color: var(--text-muted); max-width: 600px; margin: 0 auto; }
+
+.bmi-card { background: var(--card); padding: 3rem; border-radius: 32px; box-shadow: 0 20px 40px -10px rgba(0,0,0,0.05); margin-bottom: 4rem; border: 1px solid var(--border); }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1.5rem; }
+
+.input-group { margin-bottom: 1.2rem; }
+.input-label { display: block; margin-bottom: 0.6rem; font-weight: 700; font-size: 0.9rem; color: var(--text); text-transform: uppercase; letter-spacing: 0.5px; }
+.input-field { width: 100%; padding: 0.9rem; border: 2px solid var(--border); border-radius: 14px; font-size: 1rem; transition: 0.2s; outline: none; }
+.input-field:focus { border-color: var(--primary); background: #f0fdf4; }
+
+.btn-calc { background: var(--primary); color: #fff; border: none; padding: 1.2rem; width: 100%; border-radius: 16px; font-size: 1.1rem; font-weight: 800; cursor: pointer; transition: 0.3s; box-shadow: 0 10px 20px -5px rgba(16, 185, 129, 0.3); margin-top: 1rem; }
+.btn-calc:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 15px 25px -5px rgba(16, 185, 129, 0.4); }
+
+.results-summary { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 3rem; }
+.summary-box { background: var(--card); padding: 2rem; border-radius: 24px; text-align: center; border: 1px solid var(--border); }
+.bmi-score { font-size: 2.5rem; font-weight: 900; margin-top: 0.5rem; }
+
+.plan-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.plan-card { background: var(--card); border-radius: 28px; padding: 2.5rem; border: 1px solid var(--border); box-shadow: 0 10px 20px rgba(0,0,0,0.02); }
+.day-name { font-size: 1.4rem; display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1.5rem; border-bottom: 2px solid var(--border); padding-bottom: 1rem; color: var(--primary); }
+.plan-details { line-height: 1.8; }
+.plan-details p { margin-bottom: 1rem; padding-left: 1.5rem; position: relative; }
+.plan-details p::before { content: '•'; position: absolute; left: 0; color: var(--primary); font-weight: 800; }
+
+.section-title { font-size: 2.2rem; font-weight: 900; text-align: center; margin: 4rem 0 2rem; color: #0f172a; }
+.meal-tag { font-size: 0.85rem; font-weight: 800; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+
+@media (max-width: 768px) {
+    .form-grid, .results-summary, .plan-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 1.8rem; }
+    .hero { padding: 3rem 0; }
+    .bmi-card { padding: 1.5rem; }
+}
